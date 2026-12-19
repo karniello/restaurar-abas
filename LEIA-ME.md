@@ -84,3 +84,10 @@ Tudo acontece **localmente, no seu computador**:
   aquelas sessões.
 - **Uma aba antiga não aparece** — veja a seção "O que ele consegue
   recuperar" acima.
+
+## Autor
+
+Ápio Carniello e Silva — Marion
+
+Versão 1.0.1 — marcas de autoria no código e na documentação (sem
+alteração funcional).

@@ -73,6 +73,16 @@ ou você quer ver a lista completa e escolher o que reabrir.
   formato `mozLz4` do `sessionstore.jsonlz4`, incluindo `_closedTabs` e
   `_closedWindows`.
 
+## ✍️ Autor
+
+**Ápio Carniello e Silva — Marion**
+
+## 📝 Histórico de versões
+
+- **v1.0.1** (19/12/2026) — Marcas de autoria no código e na documentação.
+  Sem alteração funcional.
+- **v1.0** — Primeira versão pública.
+
 ## 📄 Licença
 
 Uso livre para fins pessoais e educacionais. Feito por

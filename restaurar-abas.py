@@ -1,7 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# ===========================================================================
+# Restaurar Abas
+# Autor: Ápio Carniello e Silva
+# Empresa: Marion
+# Descrição: Lista e reabre abas fechadas dos navegadores instalados.
+# ===========================================================================
 """
 Restaurar Abas — lista e reabre abas fechadas dos navegadores instalados.
+
+Autor: Ápio Carniello e Silva — Marion
 
 Somente biblioteca padrão do Python. Lê (sem modificar) os arquivos de
 sessão salvos pelos navegadores Chrome, Edge, Brave, Opera e Firefox,
@@ -24,6 +32,10 @@ import sys
 import tempfile
 from dataclasses import dataclass, field
 from pathlib import Path
+
+__version__ = "1.0.1"
+__author__ = "Ápio Carniello e Silva"
+__company__ = "Marion"
 
 # ---------------------------------------------------------------------------
 # Modelo de dados
@@ -552,7 +564,7 @@ def modo_gui() -> int:
     from tkinter import filedialog, messagebox, ttk
 
     janela = tk.Tk()
-    janela.title("Restaurar Abas")
+    janela.title(f"Restaurar Abas — v{__version__}")
     janela.geometry("980x560")
     janela.minsize(720, 420)
 
@@ -698,5 +710,6 @@ def main(argv=None) -> int:
     return modo_gui()
 
 
+# Restaurar Abas — Ápio Carniello e Silva (Marion)
 if __name__ == "__main__":
     sys.exit(main())

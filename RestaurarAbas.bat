@@ -1,5 +1,7 @@
 @echo off
 rem Restaurar Abas - lancador para Windows
+rem Autor: Apio Carniello e Silva - Marion
+rem Versao: 1.0.1
 rem Verifica se o Python esta instalado e abre o programa sem janela de console.
 
 setlocal
